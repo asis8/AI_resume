@@ -1,4 +1,0 @@
-Data Scientist: Python, Machine Learning, Deep Learning, SQL, Pandas, NumPy
-Frontend Developer: JavaScript, HTML, CSS, React, Git
-Cloud Engineer: AWS, Docker, Linux, Python, Communication
-Software Engineer: Java, C++, Problem Solving, Data Structures, Git
